@@ -512,7 +512,7 @@ export default function Home() {
       </section>
 
       {/* Value Propositions Section */}
-      <section className="py-20 px-4" style={{backgroundColor: '#f5f5dc'}}>
+      <section className="py-20 px-4 bg-white">
         <motion.div 
           className="max-w-6xl mx-auto"
           initial="initial"

@@ -220,7 +220,7 @@ export default function AboutPage() {
 
       {/* VALUES SECTION */}
       <motion.section 
-        className="py-20 px-4"
+        className="py-20 px-4 bg-white"
         initial="initial"
         whileInView="animate"
         viewport={{ once: true }}
