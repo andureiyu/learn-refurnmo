@@ -268,7 +268,7 @@ export default function TeamPage() {
               {/* Contact */}
               <div className="text-center sm:text-left">
                 <h4 className="text-lg font-bold mb-3 md:mb-4" style={{fontFamily: 'Segoe UI, sans-serif'}}>Contact</h4>
-                <div className="flex flex-col gap-2 text-sm opacity-90" style={{fontFamily: 'Segoe UI, sans-serif'}}>
+                <div className="flex flex-col gap-2 text-sm opacity-90 items-center sm:items-start" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   <p>Davao City, Philippines</p>
                   <p>refurnmo@gmail.com</p>
                   <p>+63 123 456 7890</p>

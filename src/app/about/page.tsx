@@ -107,16 +107,16 @@ export default function AboutPage() {
         variants={staggerContainer}
       >
         {/* Top Half - White Background */}
-        <div className="bg-white pt-40 pb-10 px-4">
+        <div className="bg-white pt-32 md:pt-40 pb-10 px-4">
           <div className="max-w-6xl mx-auto">
-            <motion.div className="text-center mb-12" variants={fadeInUp}>
-              <p className="text-sm uppercase tracking-wider mb-4" style={{color: '#df7a5e', fontWeight: 600, fontFamily: 'Segoe UI, sans-serif'}}>
+            <motion.div className="text-center mb-8 md:mb-12" variants={fadeInUp}>
+              <p className="text-xs md:text-sm uppercase tracking-wider mb-3 md:mb-4" style={{color: '#df7a5e', fontWeight: 600, fontFamily: 'Segoe UI, sans-serif'}}>
                 ABOUT US
               </p>
-              <h1 className="text-5xl md:text-7xl font-bold mb-6" style={{color: '#df7a5e', fontFamily: 'Segoe UI, sans-serif'}}>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-4 md:mb-6 px-2" style={{color: '#df7a5e', fontFamily: 'Segoe UI, sans-serif'}}>
                 Giving Furniture a<br />Second Life Starting 2025
               </h1>
-              <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed" style={{fontFamily: 'Segoe UI, sans-serif'}}>
+              <p className="text-base md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-4" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                 RefurnMo is a social impact platform on a mission to inspire and empower everyone to give pre-loved furniture a second chance.
               </p>
             </motion.div>
@@ -126,14 +126,14 @@ export default function AboutPage() {
               className="relative w-full max-w-3xl mx-auto"
               style={{zIndex: 10}}
             >
-              <div className="bg-white rounded-3xl shadow-2xl overflow-hidden flex items-center justify-center" style={{aspectRatio: '16/9', background: '#df7a5e'}}>
-                <div className="w-full h-full flex items-center justify-center p-8">
+              <div className="bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex items-center justify-center" style={{aspectRatio: '16/9', background: '#df7a5e'}}>
+                <div className="w-full h-full flex items-center justify-center p-4 md:p-8">
                   <Image 
                     src="/images/RefurnMoIcon.png" 
                     alt="RefurnMo Logo" 
                     width={500}
                     height={500}
-                    className="max-w-md w-full h-auto object-contain"
+                    className="max-w-[200px] sm:max-w-xs md:max-w-md w-full h-auto object-contain"
                   />
                 </div>
               </div>
@@ -142,54 +142,54 @@ export default function AboutPage() {
         </div>
 
         {/* Bottom Half - Orange Background */}
-        <div className="py-20 px-4" style={{backgroundColor: '#df7a5e', marginTop: '-260px', paddingTop: '280px'}}>
+        <div className="py-12 md:py-20 px-4" style={{backgroundColor: '#df7a5e', marginTop: '-260px', paddingTop: '280px'}}>
           <div className="max-w-6xl mx-auto text-center">
-            <motion.div variants={fadeInUp} className="mb-24 pt-8">
-              <div className="inline-block p-4 rounded-full bg-white/10 mb-6">
-                <FaRecycle className="text-5xl text-white" />
+            <motion.div variants={fadeInUp} className="mb-16 md:mb-24 pt-4 md:pt-8">
+              <div className="inline-block p-3 md:p-4 rounded-full bg-white/10 mb-4 md:mb-6">
+                <FaRecycle className="text-3xl md:text-5xl text-white" />
               </div>
-              <p className="text-sm uppercase tracking-wider mb-4 text-white font-semibold">
+              <p className="text-xs md:text-sm uppercase tracking-wider mb-3 md:mb-4 text-white font-semibold px-4">
                 WE DREAM OF A PLANET WITH
               </p>
-              <h2 className="text-4xl md:text-6xl text-[#fffb9b]" style={{fontFamily: "'Rammetto One', sans-serif", fontWeight: 400}}>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#fffb9b] px-4" style={{fontFamily: "'Rammetto One', sans-serif", fontWeight: 400}}>
                 no furniture waste
               </h2>
             </motion.div>
 
             {/* Stats Section */}
             <motion.div 
-              className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-32 pb-8"
+              className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mt-16 md:mt-32 pb-8"
               variants={staggerContainer}
             >
-              <motion.div variants={fadeInUp} className="text-center">
-                <div className="inline-block p-4 rounded-full bg-white/10 mb-4">
-                  <FaRecycle className="text-4xl text-white" />
+              <motion.div variants={fadeInUp} className="text-center px-4">
+                <div className="inline-block p-3 md:p-4 rounded-full bg-white/10 mb-3 md:mb-4">
+                  <FaRecycle className="text-3xl md:text-4xl text-white" />
                 </div>
-                <h3 className="text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
-                <p className="text-xl font-semibold text-white mb-3">FURNITURE TO BE SAVED</p>
-                <p className="text-white/80 text-sm leading-relaxed fontFamily: 'Segoe UI', sans-serif">
+                <h3 className="text-3xl md:text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
+                <p className="text-lg md:text-xl font-semibold text-white mb-2 md:mb-3">FURNITURE TO BE SAVED</p>
+                <p className="text-white/80 text-sm leading-relaxed" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   We save good furniture from going to waste, through our platform and community.
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="text-center">
-                <div className="inline-block p-4 rounded-full bg-white/10 mb-4">
-                  <FaUsers className="text-4xl text-white" />
+              <motion.div variants={fadeInUp} className="text-center px-4">
+                <div className="inline-block p-3 md:p-4 rounded-full bg-white/10 mb-3 md:mb-4">
+                  <FaUsers className="text-3xl md:text-4xl text-white" />
                 </div>
-                <h3 className="text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
-                <p className="text-xl font-semibold text-white mb-3">REGISTERED USERS</p>
-                <p className="text-white/80 text-sm leading-relaxed ">
+                <h3 className="text-3xl md:text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
+                <p className="text-lg md:text-xl font-semibold text-white mb-2 md:mb-3">REGISTERED USERS</p>
+                <p className="text-white/80 text-sm leading-relaxed" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   Using the RefurnMo app around the metro, making sustainable choices easier.
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="text-center">
-                <div className="inline-block p-4 rounded-full bg-white/10 mb-4">
-                  <FaHandshake className="text-4xl text-white" />
+              <motion.div variants={fadeInUp} className="text-center px-4">
+                <div className="inline-block p-3 md:p-4 rounded-full bg-white/10 mb-3 md:mb-4">
+                  <FaHandshake className="text-3xl md:text-4xl text-white" />
                 </div>
-                <h3 className="text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
-                <p className="text-xl font-semibold text-white mb-3">BUSINESS PARTNERS</p>
-                <p className="text-white/80 text-sm leading-relaxed">
+                <h3 className="text-3xl md:text-4xl text-white mb-2" style={{fontFamily: "'BBH Sans Bogle', sans-serif", fontWeight: 400}}>WE NEED</h3>
+                <p className="text-lg md:text-xl font-semibold text-white mb-2 md:mb-3">BUSINESS PARTNERS</p>
+                <p className="text-white/80 text-sm leading-relaxed" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   Actively helping to save good furniture from going to waste.
                 </p>
               </motion.div>
@@ -227,11 +227,11 @@ export default function AboutPage() {
         variants={staggerContainer}
       >
         <div className="max-w-6xl mx-auto">
-          <motion.div variants={fadeInUp} className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl mb-6" style={{color: '#df7a5e', fontFamily: "'Baloo 2', sans-serif", fontWeight: 800}}>
+          <motion.div variants={fadeInUp} className="text-center mb-12 md:mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl mb-4 md:mb-6 px-4" style={{color: '#df7a5e', fontFamily: "'Baloo 2', sans-serif", fontWeight: 800}}>
               Our Core Values
             </h2>
-            <p className="text-md text-[#00615f] max-w-3xl mx-auto font-bold">
+            <p className="text-sm md:text-md text-[#00615f] max-w-3xl mx-auto font-bold px-4">
               We believe in making sustainable choices accessible, affordable, and convenient for everyone.
             </p>
           </motion.div>
@@ -331,11 +331,13 @@ export default function AboutPage() {
                   Follow Our Journey
                 </a>
                 <a 
-                  href="mailto:refurnmo@gmail.com"
+                  href="https://forms.gle/C3AgnjBZvPDmPRFn6"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-[#df7a5e] transition-all duration-300"
                 >
                   <FaEnvelope className="text-xl" />
-                  Get in Touch
+                  Partnership Validation
                 </a>
               </motion.div>
             </motion.div>
@@ -373,7 +375,7 @@ export default function AboutPage() {
               {/* Contact Info */}
               <div className="text-center sm:text-left">
                 <h4 className="text-lg font-bold mb-3 md:mb-4" style={{fontFamily: 'Segoe UI, sans-serif'}}>Get in Touch</h4>
-                <div className="flex flex-col gap-2 md:gap-3 text-sm text-white/90" style={{fontFamily: 'Segoe UI, sans-serif'}}>
+                <div className="flex flex-col gap-2 md:gap-3 text-sm text-white/90 items-center sm:items-start" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   <div className="flex items-start gap-2">
                     <FaMapMarkerAlt className="mt-1 text-white/80" />
                     <span>Davao City, Philippines</span>

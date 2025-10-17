@@ -642,10 +642,16 @@ export default function Home() {
               <FaFacebook />
               Facebook
             </button>
-            <button className="px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2" style={{backgroundColor: 'transparent', border: '2px solid #df7a5e', color: '#df7a5e'}} onMouseEnter={(e) => {e.currentTarget.style.backgroundColor = '#df7a5e'; e.currentTarget.style.color = 'white';}} onMouseLeave={(e) => {e.currentTarget.style.backgroundColor = 'transparent'; e.currentTarget.style.color = '#df7a5e';}}>
+            <a 
+              href="https://forms.gle/v9NqrLohvTaktDjo8"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2 hover:bg-[#df7a5e] hover:text-white" 
+              style={{backgroundColor: 'transparent', border: '2px solid #df7a5e', color: '#df7a5e'}}
+            >
               <FaEnvelope />
-              Contact Us
-            </button>
+              Customer Validation
+            </a>
           </motion.div>
         </motion.div>
       </section>
@@ -704,7 +710,7 @@ export default function Home() {
               {/* Contact Info */}
               <div className="text-center sm:text-left">
                 <h4 className="text-lg font-bold mb-3 md:mb-4" style={{fontFamily: 'Segoe UI, sans-serif'}}>Get in Touch</h4>
-                <div className="flex flex-col gap-2 md:gap-3 text-sm text-white/90" style={{fontFamily: 'Segoe UI, sans-serif'}}>
+                <div className="flex flex-col gap-2 md:gap-3 text-sm text-white/90 items-center sm:items-start" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   <div className="flex items-start gap-2">
                     <FaMapMarkerAlt className="mt-1 text-white/80" />
                     <span>Davao City, Philippines</span>
