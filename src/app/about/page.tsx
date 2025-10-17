@@ -219,8 +219,9 @@ export default function AboutPage() {
       </motion.section>
 
       {/* VALUES SECTION */}
-      <motion.section 
-        className="py-20 px-4 bg-white"
+      <motion.section
+        className="py-20 px-4"
+        style={{backgroundColor: '#f5f5dc'}}
         initial="initial"
         whileInView="animate"
         viewport={{ once: true }}
