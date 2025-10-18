@@ -646,7 +646,7 @@ export default function Home() {
               href="https://forms.gle/v9NqrLohvTaktDjo8"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2 hover:bg-[#df7a5e] hover:text-white" 
+              className="px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2 hover:bg-[#df7a5e] hover:text-white hover:scale-105" 
               style={{backgroundColor: 'transparent', border: '2px solid #df7a5e', color: '#df7a5e'}}
             >
               <FaEnvelope />
@@ -738,12 +738,6 @@ export default function Home() {
                     className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-[#df7a5e] transition-all duration-300 hover:scale-110"
                   >
                     <FaFacebook className="text-xl" />
-                  </a>
-                  <a 
-                    href="#"
-                    className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-[#df7a5e] transition-all duration-300 hover:scale-110"
-                  >
-                    <FaInstagram className="text-xl" />
                   </a>
                   <a 
                     href="mailto:nmichaelandrei@gmail.com"

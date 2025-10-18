@@ -43,7 +43,7 @@ export default function TeamPage() {
   ];
 
   return (
-    <div className="min-h-screen" style={{backgroundColor: '#f5f5dc'}}>
+    <div className="min-h-screen" style={{backgroundColor: 'white'}}>
       {/* NAVBAR - Same as other pages */}
       <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-full max-w-6xl px-4">
         <div className="bg-white/95 backdrop-blur-md rounded-full shadow-xl px-16 py-5">
@@ -225,7 +225,7 @@ export default function TeamPage() {
       </section>
 
       {/* Footer with Diagonal Wave Design - Like Blue Reference */}
-      <footer className="relative mt-32">
+      <footer className="relative mt-10">
         {/* Diagonal Wave Background - Single smooth curve */}
         <div 
           className="w-full h-64 relative"
@@ -270,8 +270,8 @@ export default function TeamPage() {
                 <h4 className="text-lg font-bold mb-3 md:mb-4" style={{fontFamily: 'Segoe UI, sans-serif'}}>Contact</h4>
                 <div className="flex flex-col gap-2 text-sm opacity-90 items-center sm:items-start" style={{fontFamily: 'Segoe UI, sans-serif'}}>
                   <p>Davao City, Philippines</p>
-                  <p>refurnmo@gmail.com</p>
-                  <p>+63 123 456 7890</p>
+                  <p>nmichaelandrei@gmail.com</p>
+                  <p>+63 92 882 1122</p>
                 </div>
               </div>
 
@@ -288,13 +288,7 @@ export default function TeamPage() {
                     <FaFacebook className="text-xl text-white" />
                   </a>
                   <a 
-                    href="#" 
-                    className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center hover:bg-white/30 transition-all"
-                  >
-                    <FaInstagram className="text-xl text-white" />
-                  </a>
-                  <a 
-                    href="#" 
+                    href="mailto:nmichaelandrei@gmail.com" 
                     className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center hover:bg-white/30 transition-all"
                   >
                     <FaEnvelope className="text-xl text-white" />

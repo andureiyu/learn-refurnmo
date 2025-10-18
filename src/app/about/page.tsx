@@ -335,7 +335,7 @@ export default function AboutPage() {
                   href="https://forms.gle/C3AgnjBZvPDmPRFn6"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-[#df7a5e] transition-all duration-300"
+                  className="inline-flex items-center gap-3 bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-[#df7a5e] transition-all duration-300 hover:scale-105"
                 >
                   <FaEnvelope className="text-xl" />
                   Partnership Validation
@@ -408,13 +408,7 @@ export default function AboutPage() {
                     <FaFacebook className="text-xl" />
                   </a>
                   <a 
-                    href="#"
-                    className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-[#df7a5e] transition-all duration-300 hover:scale-110"
-                  >
-                    <FaInstagram className="text-xl" />
-                  </a>
-                  <a 
-                    href="mailto:refurnmo@gmail.com"
+                    href="mailto:nmichaelandrei@gmail.com"
                     className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-[#df7a5e] transition-all duration-300 hover:scale-110"
                   >
                     <FaEnvelope className="text-xl" />
